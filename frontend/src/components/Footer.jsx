@@ -41,11 +41,11 @@ const Footer = () => {
           <div>
             <h3 className="font-bold text-lg mb-4">Zones d'intervention</h3>
             <ul className="space-y-2">
-              <li><a href="/aucamville" className="text-blue-200 hover:text-white transition-colors">Aucamville</a></li>
-              <li><a href="/launaguet" className="text-blue-200 hover:text-white transition-colors">Launaguet</a></li>
+              <li><a href="/toulouse" className="text-blue-200 hover:text-white transition-colors">Toulouse</a></li>
               <li><a href="/castelginest" className="text-blue-200 hover:text-white transition-colors">Castelginest</a></li>
               <li><a href="/fenouillet" className="text-blue-200 hover:text-white transition-colors">Fenouillet</a></li>
-              <li><a href="/toulouse" className="text-blue-200 hover:text-white transition-colors">Toulouse</a></li>
+              <li><a href="/aucamville" className="text-blue-200 hover:text-white transition-colors">Aucamville</a></li>
+              <li><a href="/launaguet" className="text-blue-200 hover:text-white transition-colors">Launaguet</a></li>
             </ul>
           </div>
 
