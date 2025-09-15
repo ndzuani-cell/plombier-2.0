@@ -30,16 +30,6 @@ const HeroSection = () => {
 
   return (
     <section className="relative min-h-[700px] bg-gray-50 overflow-hidden">
-      {/* Background Image */}
-      <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{
-          backgroundImage: `url(${mockData.hero.backgroundImage})`,
-        }}
-      >
-        <div className="absolute inset-0 bg-black bg-opacity-20"></div>
-      </div>
-
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
         <div className="grid lg:grid-cols-12 gap-8 items-center">
           {/* Content */}
