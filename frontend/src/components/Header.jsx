@@ -18,8 +18,8 @@ const Header = () => {
                 <span className="text-white font-bold text-lg">🔥</span>
               </div>
               <div className="flex items-center">
-                <span className="text-2xl font-bold text-blue-900">Climeo</span>
-                <span className="text-2xl font-bold text-orange-500">31</span>
+                <span className="text-2xl font-bold text-blue-900">Plombier</span>
+                <span className="text-2xl font-bold text-orange-500">2.0</span>
               </div>
             </div>
           </div>
