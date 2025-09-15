@@ -55,17 +55,17 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-orange-500" />
-                <span className="text-blue-200">06 00 00 00 00</span>
+                <span className="text-blue-200">07 80 41 10 53</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="w-5 h-5 text-orange-500" />
-                <span className="text-blue-200">contact@climeo31.fr</span>
+                <span className="text-blue-200">contact@plombier2point0.fr</span>
               </div>
               <div className="flex items-start space-x-3">
                 <MapPin className="w-5 h-5 text-orange-500 mt-1" />
                 <span className="text-blue-200">
-                  Aucamville<br />
-                  31140 Haute-Garonne
+                  2 rue de Metz<br />
+                  31000 Toulouse
                 </span>
               </div>
             </div>
