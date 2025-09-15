@@ -17,32 +17,37 @@ const ServicesSection = () => {
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {mockData.services.map((service, index) => (
-            <Card key={index} className="group border-0 shadow-lg rounded-2xl hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
-              <div className="aspect-video overflow-hidden">
-                <img 
-                  src={service.image} 
-                  alt={service.title}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                />
-              </div>
-              <CardContent className="p-6">
-                <h3 className="text-xl font-bold text-blue-900 mb-3">
-                  {service.title}
-                </h3>
-                <p className="text-gray-600 leading-relaxed mb-4">
-                  {service.description}
-                </p>
-                <a 
-                  href={service.link}
-                  className="inline-flex items-center text-orange-500 hover:text-orange-600 font-medium transition-colors duration-200"
-                >
-                  En savoir plus
-                  <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform duration-200" />
-                </a>
-              </CardContent>
-            </Card>
-          ))}
+          {mockData.services.map((service, index) => {
+            const colors = ['text-orange-500', 'text-blue-900', 'text-yellow-600', 'text-blue-900'];
+            const arrowColors = ['bg-orange-500', 'bg-gray-400', 'bg-yellow-500', 'bg-gray-400'];
+            
+            return (
+              <Card key={index} className="group border-0 shadow-lg rounded-2xl hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden h-[450px]">
+                <div className="h-[280px] overflow-hidden">
+                  <img 
+                    src={service.image} 
+                    alt={service.title}
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  />
+                </div>
+                <CardContent className="p-6 h-[170px] flex flex-col justify-between">
+                  <div>
+                    <h3 className={`text-xl font-bold mb-3 ${colors[index]}`}>
+                      {service.title}
+                    </h3>
+                    <p className="text-gray-600 leading-relaxed text-sm">
+                      {service.description}
+                    </p>
+                  </div>
+                  <div className="flex justify-end">
+                    <div className={`w-10 h-10 ${arrowColors[index]} rounded-full flex items-center justify-center`}>
+                      <ArrowRight className="w-5 h-5 text-white" />
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            );
+          })}
         </div>
       </div>
     </section>
