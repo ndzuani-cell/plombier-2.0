@@ -19,24 +19,27 @@ const FeaturesSection = () => {
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
           {mockData.features.map((feature, index) => (
-            <div key={index} className="text-center">
+            <div key={index} className="flex items-start space-x-4">
               {/* Icône avec fond coloré */}
-              <div className={`w-24 h-24 ${cardColors[index]} rounded-2xl mx-auto mb-6 flex items-center justify-center shadow-lg`}>
+              <div className={`w-16 h-16 ${cardColors[index]} rounded-2xl flex items-center justify-center shadow-lg flex-shrink-0`}>
                 <img 
                   src={feature.icon} 
                   alt={feature.title}
-                  className="w-12 h-12 filter brightness-0"
+                  className="w-8 h-8 filter brightness-0"
                 />
               </div>
               
-              <h3 className="text-xl font-bold text-blue-900 mb-4">
-                {feature.title}
-              </h3>
-              <p className="text-gray-600 leading-relaxed">
-                {feature.description}
-              </p>
+              {/* Contenu texte */}
+              <div className="flex-1">
+                <h3 className="text-lg font-bold text-blue-900 mb-2">
+                  {feature.title}
+                </h3>
+                <p className="text-gray-600 leading-relaxed text-sm">
+                  {feature.description}
+                </p>
+              </div>
             </div>
           ))}
         </div>
