@@ -20,7 +20,7 @@ const Footer = () => {
               </div>
             </div>
             <p className="text-blue-200 leading-relaxed">
-              Votre expert en plomberie et chauffage à Aucamville, Launaguet, Castelginest et Toulouse. 
+              Votre expert en plomberie et chauffage à Toulouse et alentours. 
               Dépannage rapide, installation et entretien.
             </p>
           </div>
