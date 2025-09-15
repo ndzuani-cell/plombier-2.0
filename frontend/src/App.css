@@ -32,3 +32,28 @@
         transform: rotate(360deg);
     }
 }
+
+/* Styles personnalisés pour le clone Climeo31 */
+.line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Smooth transitions pour les interactions */
+* {
+    scroll-behavior: smooth;
+}
+
+/* Style pour les boutons avec gradients subtils */
+.bg-gradient-to-r {
+    background-image: linear-gradient(to right, var(--tw-gradient-stops));
+}
+
+/* Amélioration des focus states pour l'accessibilité */
+.focus\:ring-2:focus {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--ring-color, #3b82f6);
+}
