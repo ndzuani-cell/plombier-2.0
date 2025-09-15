@@ -1,18 +1,17 @@
-// Données mockées pour le site Climeo31
+// Données mockées pour le site Plombier2.0
 export const mockData = {
   // Navigation
   navigation: [
     { name: 'Plomberie', href: '/plomberie' },
     { name: 'Chauffage', href: '/chauffage' },
     { name: 'Climatisation', href: '/climatisation' },
-    { name: 'Domotique', href: '/domotique' },
     { name: 'Toutes les pages', href: '/pages', hasDropdown: true }
   ],
 
   // Hero section
   hero: {
-    title: 'Votre Plombier Chauffagiste basé à Aucamville et alentours',
-    subtitle: 'Un artisan local pour l\'installation, l\'entretien et le dépannage d\'urgence à des tarifs accessibles. Plombier et chauffagiste expert à Aucamville, Castelginest, Fenouillet, Toulouse et sa région.',
+    title: 'Votre Plombier Chauffagiste basé à Toulouse et alentours',
+    subtitle: 'Un artisan local pour l\'installation, l\'entretien et le dépannage d\'urgence à des tarifs accessibles. Plombier et chauffagiste expert à Toulouse, Castelginest, Fenouillet, aucamville et sa région.',
     ctaText: 'Devis sous 24h',
     approvalText: 'Service approuvé par + de 100 foyers',
     backgroundImage: 'https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67cf14582eda3878eaa12b4c_plombier-aucamville.png'
