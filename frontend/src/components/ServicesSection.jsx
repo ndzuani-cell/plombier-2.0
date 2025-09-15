@@ -16,10 +16,10 @@ const ServicesSection = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
           {mockData.services.map((service, index) => {
-            const colors = ['text-orange-500', 'text-blue-900', 'text-yellow-600', 'text-blue-900'];
-            const arrowColors = ['bg-orange-500', 'bg-gray-400', 'bg-yellow-500', 'bg-gray-400'];
+            const colors = ['text-orange-500', 'text-blue-900', 'text-yellow-600'];
+            const arrowColors = ['bg-orange-500', 'bg-gray-400', 'bg-yellow-500'];
             
             return (
               <Card key={index} className="group border-0 shadow-lg rounded-2xl hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden h-[450px]">
