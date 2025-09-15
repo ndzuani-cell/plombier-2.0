@@ -32,7 +32,6 @@ const Footer = () => {
               <li><a href="/plomberie" className="text-blue-200 hover:text-white transition-colors">Plomberie</a></li>
               <li><a href="/chauffage" className="text-blue-200 hover:text-white transition-colors">Chauffage</a></li>
               <li><a href="/climatisation" className="text-blue-200 hover:text-white transition-colors">Climatisation</a></li>
-              <li><a href="/domotique" className="text-blue-200 hover:text-white transition-colors">Domotique</a></li>
               <li><a href="/depannage" className="text-blue-200 hover:text-white transition-colors">Dépannage d'urgence</a></li>
             </ul>
           </div>
