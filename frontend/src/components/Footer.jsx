@@ -92,7 +92,7 @@ const Footer = () => {
         <div className="border-t border-blue-800 py-6">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-blue-200 text-sm mb-4 md:mb-0">
-              © 2024 Climeo31. Tous droits réservés. | RGE Qualibat | Garantie décennale
+              © 2024 Plombier2.0. Tous droits réservés. | RGE Qualibat | Garantie décennale
             </div>
             <div className="flex space-x-6 text-sm">
               <a href="/mentions-legales" className="text-blue-200 hover:text-white transition-colors">
