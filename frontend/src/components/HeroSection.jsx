@@ -53,9 +53,19 @@ const HeroSection = () => {
             </p>
           </div>
 
-          {/* Contact Form */}
-          <div className="lg:col-span-5 flex justify-end">
-            <Card className="w-full max-w-md bg-white shadow-xl rounded-2xl border-0">
+          {/* Contact Form avec Image de fond */}
+          <div className="lg:col-span-5 flex justify-end relative">
+            {/* Image de fond derrière le formulaire */}
+            <div 
+              className="absolute -right-8 -top-8 -bottom-8 w-[120%] bg-cover bg-center bg-no-repeat z-0"
+              style={{
+                backgroundImage: `url(${mockData.hero.backgroundImage})`,
+              }}
+            >
+              <div className="absolute inset-0 bg-black bg-opacity-20"></div>
+            </div>
+            
+            <Card className="w-full max-w-md bg-white shadow-xl rounded-2xl border-0 relative z-10">
               <CardContent className="p-8">
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div>
