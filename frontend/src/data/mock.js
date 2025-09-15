@@ -60,12 +60,6 @@ export const mockData = {
       title: 'Climatisation',
       description: 'Climatisation réversible dès 1150€, confort optimal été comme hiver.',
       link: '/climatisation'
-    },
-    {
-      image: 'https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67d02b34e36d08e165b83474_thermostatique-climeo31-aucamville.png',
-      title: 'Tête de chauffage connectée',
-      description: 'Chauffage intelligent, contrôlez votre confort depuis votre smartphone.',
-      link: '/tete-de-chauffage-connectee'
     }
   ],
 
