@@ -1192,4 +1192,317 @@ p {
     .service-hero-content h1 {
         font-size: 1.75rem;
     }
+    
+    /* Contact page mobile styles */
+    .contact-cards {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .form-row {
+        flex-direction: column;
+    }
+    
+    .villes-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.25rem;
+    }
+    
+    .ville-item {
+        font-size: 0.8rem;
+    }
+    
+    .reassurance-items {
+        gap: 1rem;
+    }
+}
+
+/* Contact Page Styles */
+.hero-contact {
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    padding: 4rem 0;
+    text-align: center;
+    color: white;
+}
+
+.hero-contact h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.hero-contact p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.contact-info {
+    padding: 4rem 0;
+    background: white;
+}
+
+.contact-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.contact-card {
+    background: white;
+    border: 2px solid #e3f2fd;
+    border-radius: 1rem;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.contact-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.phone-icon {
+    color: #f97316;
+}
+
+.clock-icon {
+    color: #1e3a8a;
+}
+
+.location-icon {
+    color: #16a34a;
+}
+
+.contact-card h3 {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #1e3a8a;
+    margin-bottom: 1rem;
+}
+
+.phone-number {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #f97316;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.phone-number:hover {
+    color: #ea580c;
+}
+
+.schedule {
+    text-align: left;
+    max-width: 250px;
+    margin: 0 auto;
+}
+
+.schedule-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.schedule-item:last-child {
+    border-bottom: none;
+}
+
+.schedule-item span {
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.schedule-item strong {
+    color: #1e3a8a;
+    font-weight: bold;
+}
+
+.contact-main {
+    padding: 4rem 0;
+    background: #f8fafc;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.contact-form-section h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1e3a8a;
+    margin-bottom: 2rem;
+}
+
+.contact-form {
+    background: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.form-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    flex: 1;
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.btn-large {
+    width: 100%;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transform: translateY(0);
+    transition: all 0.3s ease;
+}
+
+.btn-large:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(249, 115, 22, 0.3);
+}
+
+.contact-side h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1e3a8a;
+    margin-bottom: 2rem;
+}
+
+.intervention-zone {
+    background: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.zone-card h3 {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #1e3a8a;
+    margin-bottom: 1rem;
+}
+
+.zone-card p {
+    color: #6b7280;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.villes-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+}
+
+.ville-item {
+    color: #6b7280;
+    font-size: 0.9rem;
+    padding: 0.25rem 0;
+}
+
+.reassurance-section {
+    background: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.reassurance-section h3 {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #1e3a8a;
+    margin-bottom: 1.5rem;
+}
+
+.reassurance-items {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.reassurance-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    background: #f8fafc;
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+
+.reassurance-icon {
+    background: #dcfce7;
+    color: #16a34a;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.reassurance-content h4 {
+    font-weight: bold;
+    color: #1e3a8a;
+    margin-bottom: 0.25rem;
+}
+
+.reassurance-content p {
+    color: #6b7280;
+    font-size: 0.9rem;
+    line-height: 1.4;
 }
