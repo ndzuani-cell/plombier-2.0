@@ -1,0 +1,316 @@
+import React from 'react';
+import { Button } from './ui/button';
+import { Card, CardContent } from './ui/card';
+import { Check } from 'lucide-react';
+import Header from './Header';
+import Footer from './Footer';
+
+const PlomberiePage = () => {
+  // Services d'urgence
+  const urgenceServices = [
+    "Fuites d'eau, infiltrations",
+    "Débouchage de canalisations", 
+    "Remplacement de robinetterie",
+    "Réparation chauffe-eau et ballon d'eau chaude"
+  ];
+
+  // Services installation salles de bains
+  const sallesBainsServices = [
+    "Pose complète de douches, baignoires, WC, lavabos",
+    "Robinetterie moderne et économique",
+    "Raccordement eau et évacuations"
+  ];
+
+  // Services chauffe-eau
+  const chauffeEauServices = [
+    "Installation chauffe-eau électriques, thermodynamiques, solaires",
+    "Remplacement rapide et entretien annuel"
+  ];
+
+  // Services raccordement
+  const raccordementServices = [
+    "Raccordement conforme au réseau d'eau potable",
+    "Installation tout-à-l'égout selon les normes en vigueur"
+  ];
+
+  // Avantages (même que page d'accueil)
+  const avantages = [
+    {
+      title: 'Garantie décennale',
+      description: 'Vos installations garanties 10 ans pour une sérénité totale.'
+    },
+    {
+      title: 'Devis sous 24h', 
+      description: 'Recevez votre devis personnalisé sous 24h !'
+    },
+    {
+      title: 'Tarifs accessibles',
+      description: 'Des prestations de qualité à des tarifs accessibles.'
+    },
+    {
+      title: 'SAV sous 24h',
+      description: 'Intervention rapide en moins de 24h pour votre confort.'
+    }
+  ];
+
+  // Couleurs des cartes d'avantages
+  const cardColors = [
+    'bg-cyan-400',
+    'bg-yellow-400', 
+    'bg-red-500',
+    'bg-orange-400'
+  ];
+
+  // Étapes méthodologie
+  const methodologie = [
+    {
+      number: '01',
+      title: 'Devis rapide',
+      description: 'Contactez-nous par téléphone ou via notre formulaire.',
+      bgColor: 'bg-pink-200',
+      textColor: 'text-blue-900'
+    },
+    {
+      number: '02', 
+      title: 'Intervention',
+      description: 'Nous vous apportons une solution adaptée.',
+      bgColor: 'bg-yellow-400',
+      textColor: 'text-blue-900'
+    },
+    {
+      number: '03',
+      title: 'Livraison & suivi', 
+      description: 'Nous assurons le suivi et restons disponibles sous 24h.',
+      bgColor: 'bg-cyan-400',
+      textColor: 'text-blue-900'
+    }
+  ];
+
+  // Critères d'éligibilité
+  const criteres = [
+    "Travaux réalisés par un artisan certifié RGE",
+    "Résidence principale construite depuis plus de 2 ans",
+    "Travaux d'amélioration énergétique éligibles (chauffage, climatisation, isolation)",
+    "Matériel répondant aux normes techniques exigées",
+    "Certaines aides dépendent des revenus du foyer"
+  ];
+
+  // Atouts majeurs
+  const atouts = [
+    "Diagnostic personnalisé",
+    "Respect des délais", 
+    "Transparence totale",
+    "Éco-responsabilité"
+  ];
+
+  return (
+    <div className="min-h-screen">
+      <Header />
+      
+      {/* Section Hero */}
+      <section className="relative h-[400px] bg-cover bg-center bg-no-repeat" 
+               style={{backgroundImage: 'url(https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67d02b348d1c45c4ba1a9b05_plombier-climeo31-aucamville.png)'}}>
+        <div className="absolute inset-0 bg-black bg-opacity-40"></div>
+        <div className="relative h-full flex items-center justify-center">
+          <div className="text-center text-white max-w-4xl px-4">
+            <h1 className="text-4xl lg:text-5xl font-bold mb-4">
+              Votre Plombier à Toulouse
+            </h1>
+            <p className="text-lg lg:text-xl">
+              Un problème de plomberie ? Plombier2.0 intervient rapidement sur Toulouse, Castelginest, Fenouillet, Aucamville 
+              et sa région.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Section Urgences & Dépannages */}
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl lg:text-4xl font-bold text-blue-900 mb-8 text-center">
+            Urgences & Dépannages express
+          </h2>
+          <div className="space-y-4">
+            {urgenceServices.map((service, index) => (
+              <div key={index} className="flex items-start space-x-3">
+                <span className="text-blue-900 text-lg">•</span>
+                <span className="text-gray-700 text-lg">{service}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Section Installation salles de bains */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl lg:text-4xl font-bold text-blue-900 mb-8 text-center">
+            Installation salles de bains & sanitaires
+          </h2>
+          <div className="space-y-4">
+            {sallesBainsServices.map((service, index) => (
+              <div key={index} className="flex items-start space-x-3">
+                <span className="text-blue-900 text-lg">•</span>
+                <span className="text-gray-700 text-lg">{service}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Section Chauffe-eau */}
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl lg:text-4xl font-bold text-blue-900 mb-8 text-center">
+            Chauffe-eau : Installation & remplacement
+          </h2>
+          <div className="space-y-4">
+            {chauffeEauServices.map((service, index) => (
+              <div key={index} className="flex items-start space-x-3">
+                <span className="text-blue-900 text-lg">•</span>
+                <span className="text-gray-700 text-lg">{service}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Section Raccordement */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl lg:text-4xl font-bold text-blue-900 mb-8 text-center">
+            Raccordement réseau eau & tout-à-l'égout
+          </h2>
+          <div className="space-y-4">
+            {raccordementServices.map((service, index) => (
+              <div key={index} className="flex items-start space-x-3">
+                <span className="text-blue-900 text-lg">•</span>
+                <span className="text-gray-700 text-lg">{service}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Section Pourquoi choisir - même que page d'accueil */}
+      <section className="py-16 bg-gray-100">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl lg:text-4xl font-bold text-blue-900 mb-4">
+              Pourquoi choisir Plombier2.0 à Toulouse ?
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            {avantages.map((avantage, index) => (
+              <div key={index} className="flex items-start space-x-4">
+                <div className={`w-16 h-16 ${cardColors[index]} rounded-2xl flex items-center justify-center shadow-lg flex-shrink-0`}>
+                  <span className="w-8 h-8 bg-black rounded-full opacity-70"></span>
+                </div>
+                <div className="flex-1">
+                  <h3 className="text-lg font-bold text-blue-900 mb-2">
+                    {avantage.title}
+                  </h3>
+                  <p className="text-gray-600 leading-relaxed text-sm">
+                    {avantage.description}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Section Méthodologie */}
+      <section className="py-16 bg-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl lg:text-4xl font-bold text-blue-900">
+              Méthodologie
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {methodologie.map((step, index) => (
+              <div key={index} className="text-center">
+                <div className={`w-20 h-32 ${step.bgColor} rounded-2xl mx-auto mb-6 flex items-center justify-center shadow-lg`}>
+                  <span className={`text-2xl font-bold ${step.textColor}`}>
+                    {step.number}
+                  </span>
+                </div>
+                <h3 className="text-xl font-bold text-blue-900 mb-4">
+                  {step.title}
+                </h3>
+                <p className="text-gray-600 leading-relaxed">
+                  {step.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Section Critères d'éligibilité */}
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            {/* Texte à gauche */}
+            <div>
+              <h2 className="text-3xl lg:text-4xl font-bold text-blue-900 mb-8">
+                Critères d'éligibilité
+              </h2>
+              <p className="text-gray-600 mb-8 text-lg">
+                Nous vous accompagnons pour vérifier précisément votre éligibilité pour bénéficier des aides financières de l'État.
+              </p>
+              
+              <div className="space-y-4 mb-8">
+                {criteres.map((critere, index) => (
+                  <div key={index} className="flex items-start space-x-3">
+                    <span className="text-blue-900 text-lg">•</span>
+                    <span className="text-gray-700">{critere}</span>
+                  </div>
+                ))}
+              </div>
+
+              <Button className="bg-blue-900 hover:bg-blue-800 text-white rounded-full px-8 py-3">
+                En savoir plus
+              </Button>
+            </div>
+
+            {/* Image et carte à droite */}
+            <div className="relative">
+              <img 
+                src="https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67cef0eb91d376e566030caf_apply-image.avif"
+                alt="Éligibilité aides financières"
+                className="w-full h-80 object-cover rounded-2xl shadow-lg"
+              />
+              
+              {/* Carte Nos atouts majeurs superposée */}
+              <Card className="absolute -bottom-6 -right-6 w-80 border-0 shadow-xl rounded-2xl bg-white">
+                <CardContent className="p-6">
+                  <h3 className="text-xl font-bold text-blue-900 mb-6">
+                    Nos atouts majeurs
+                  </h3>
+                  <div className="grid grid-cols-2 gap-4">
+                    {atouts.map((atout, index) => (
+                      <div key={index} className="flex items-center space-x-2">
+                        <div className="bg-green-100 rounded-full p-1">
+                          <Check className="w-3 h-3 text-green-600" />
+                        </div>
+                        <span className="text-sm text-gray-700">{atout}</span>
+                      </div>
+                    ))}
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+};
+
+export default PlomberiePage;
