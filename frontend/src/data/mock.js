@@ -5,7 +5,8 @@ export const mockData = {
     { name: 'Accueil', href: '/' },
     { name: 'Plomberie', href: '/plomberie' },
     { name: 'Chauffage', href: '/chauffage' },
-    { name: 'Climatisation', href: '/climatisation' }
+    { name: 'Climatisation', href: '/climatisation' },
+    { name: 'Contact', href: '/contact' }
   ],
 
   // Hero section
