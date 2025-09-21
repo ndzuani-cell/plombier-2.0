@@ -316,6 +316,78 @@ const PlomberiePage = () => {
         </div>
       </section>
 
+      {/* Section FAQ */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl lg:text-4xl font-bold text-blue-900 mb-4">
+              Questions fréquemment posées
+            </h2>
+            <p className="text-gray-600 text-lg">
+              Nous répondons aux questions les plus fréquemment posées par nos clients en plomberie sur Toulouse.
+            </p>
+          </div>
+
+          <Accordion type="single" collapsible className="space-y-4">
+            <AccordionItem value="item-1" className="bg-white rounded-2xl border border-gray-200 px-6">
+              <AccordionTrigger className="text-left text-lg font-medium text-blue-900 hover:no-underline py-6">
+                Êtes-vous habilités à installer des chauffe-eaux thermodynamiques ?
+              </AccordionTrigger>
+              <AccordionContent className="text-gray-600 pb-6">
+                Oui, Plombier2.0 est certifié RGE (Reconnu Garant de l'Environnement) et habilité à installer tous types de chauffe-eaux thermodynamiques. 
+                Nos techniciens sont formés aux dernières technologies et respectent toutes les normes en vigueur. 
+                Cette certification vous permet également de bénéficier des aides financières de l'État pour vos travaux de rénovation énergétique.
+              </AccordionContent>
+            </AccordionItem>
+
+            <AccordionItem value="item-2" className="bg-white rounded-2xl border border-gray-200 px-6">
+              <AccordionTrigger className="text-left text-lg font-medium text-blue-900 hover:no-underline py-6">
+                Vos interventions permettent-elles de bénéficier des aides de l'État ?
+              </AccordionTrigger>
+              <AccordionContent className="text-gray-600 pb-6">
+                Absolument ! Grâce à notre certification RGE, vous pouvez prétendre à plusieurs dispositifs d'aide : 
+                MaPrimeRénov', l'éco-prêt à taux zéro, la TVA réduite à 5,5%, et les aides des collectivités locales. 
+                Nous vous accompagnons dans toutes vos démarches administratives et vous aidons à monter vos dossiers de demande d'aides pour maximiser vos économies.
+              </AccordionContent>
+            </AccordionItem>
+
+            <AccordionItem value="item-3" className="bg-white rounded-2xl border border-gray-200 px-6">
+              <AccordionTrigger className="text-left text-lg font-medium text-blue-900 hover:no-underline py-6">
+                Installez-vous des systèmes d'adoucisseurs d'eau pour protéger mes appareils sanitaires ?
+              </AccordionTrigger>
+              <AccordionContent className="text-gray-600 pb-6">
+                Oui, nous proposons l'installation complète d'adoucisseurs d'eau pour protéger vos installations sanitaires du calcaire. 
+                Cet équipement prolonge la durée de vie de vos appareils (chauffe-eau, lave-linge, lave-vaisselle) et améliore votre confort quotidien. 
+                Nous vous conseillons sur le modèle le mieux adapté à votre consommation et à la dureté de l'eau dans votre secteur de Toulouse.
+              </AccordionContent>
+            </AccordionItem>
+
+            <AccordionItem value="item-4" className="bg-white rounded-2xl border border-gray-200 px-6">
+              <AccordionTrigger className="text-left text-lg font-medium text-blue-900 hover:no-underline py-6">
+                Proposez-vous des contrats d'entretien annuel pour mes équipements ?
+              </AccordionTrigger>
+              <AccordionContent className="text-gray-600 pb-6">
+                Oui, nous proposons des contrats d'entretien personnalisés pour tous vos équipements de plomberie et chauffage. 
+                Ces contrats incluent une visite annuelle préventive, un dépannage prioritaire, et des tarifs préférentiels sur les pièces et main-d'œuvre. 
+                C'est la garantie d'un fonctionnement optimal de vos installations et d'éviter les pannes coûteuses. 
+                Contactez-nous pour établir un devis sur mesure.
+              </AccordionContent>
+            </AccordionItem>
+
+            <AccordionItem value="item-5" className="bg-white rounded-2xl border border-gray-200 px-6">
+              <AccordionTrigger className="text-left text-lg font-medium text-blue-900 hover:no-underline py-6">
+                Intervenez-vous en urgence le week-end et les jours fériés ?
+              </AccordionTrigger>
+              <AccordionContent className="text-gray-600 pb-6">
+                Oui, Plombier2.0 assure un service d'urgence 7j/7 pour les dépannages critiques : fuites importantes, 
+                chaudière en panne en hiver, canalisations bouchées, etc. Nous intervenons dans les meilleurs délais sur Toulouse et sa région. 
+                Un supplément s'applique pour les interventions le week-end et jours fériés, mais nous privilégions toujours la transparence tarifaire.
+              </AccordionContent>
+            </AccordionItem>
+          </Accordion>
+        </div>
+      </section>
+
       <Footer />
     </div>
   );
