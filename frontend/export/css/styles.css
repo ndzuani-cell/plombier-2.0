@@ -876,3 +876,320 @@ p {
         gap: 0.5rem;
     }
 }
+
+/* Service Pages Styles */
+.service-hero {
+    position: relative;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.service-hero-bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.service-hero-bg::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.service-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.service-hero-content h1 {
+    font-size: 3rem;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.service-hero-content p {
+    font-size: 1.25rem;
+    color: white;
+    opacity: 0.9;
+}
+
+.service-section {
+    padding: 4rem 0;
+    background-color: white;
+}
+
+.service-section.alt {
+    background-color: #f8fafc;
+}
+
+.service-section h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.service-list {
+    list-style: none;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.service-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    font-size: 1.125rem;
+}
+
+.service-list li::before {
+    content: '•';
+    color: #1e3a8a;
+    font-weight: bold;
+    font-size: 1.25rem;
+    margin-top: 0.1rem;
+}
+
+/* Pricing Section */
+.pricing-section {
+    padding: 4rem 0;
+    background-color: white;
+}
+
+.pricing-section h2 {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-bottom: 4rem;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.price-item {
+    text-align: center;
+}
+
+.price-item h3 {
+    font-size: 2rem;
+    color: #1e3a8a;
+    margin-bottom: 1rem;
+}
+
+.price-item p {
+    font-size: 1.25rem;
+    color: #6b7280;
+}
+
+.brands-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.brand-item {
+    text-align: center;
+    padding: 2rem;
+    background-color: #f8fafc;
+    border-radius: 1rem;
+}
+
+.brand-icon {
+    width: 64px;
+    height: 64px;
+    background-color: #1e3a8a;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin: 0 auto 1rem;
+}
+
+.brand-item h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.125rem;
+}
+
+.brand-item p {
+    color: #1e3a8a;
+    font-weight: 600;
+}
+
+/* FAQ Section */
+.faq-section {
+    padding: 4rem 0;
+    background-color: #f8fafc;
+}
+
+.faq-list {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background: white;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.faq-question {
+    width: 100%;
+    padding: 1.5rem;
+    background: none;
+    border: none;
+    text-align: left;
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #1e3a8a;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+.faq-question:hover {
+    background-color: #f8fafc;
+}
+
+.faq-icon {
+    font-size: 1.5rem;
+    color: #1e3a8a;
+    transition: transform 0.3s ease;
+}
+
+.faq-item.active .faq-icon {
+    transform: rotate(45deg);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 500px;
+}
+
+.faq-answer p {
+    padding: 0 1.5rem 1.5rem;
+    color: #6b7280;
+    line-height: 1.7;
+}
+
+/* Other Services Section */
+.other-services {
+    padding: 4rem 0;
+    background-color: white;
+}
+
+.other-services h2 {
+    font-size: 3rem;
+    margin-bottom: 3rem;
+}
+
+.other-services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.other-service-card {
+    background: white;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.other-service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.other-service-card .service-image {
+    height: 250px;
+    overflow: hidden;
+}
+
+.other-service-card .service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.other-service-card:hover .service-image img {
+    transform: scale(1.1);
+}
+
+.other-service-card .service-content {
+    padding: 1.5rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Mobile Responsive for Service Pages */
+@media (max-width: 768px) {
+    .service-hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .brands-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .other-services-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .other-services h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .service-hero-content h1 {
+        font-size: 1.75rem;
+    }
+}
