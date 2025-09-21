@@ -13,6 +13,7 @@ import ClientTypesSection from "./components/ClientTypesSection";
 import TestimonialsSection from "./components/TestimonialsSection";
 import BlogSection from "./components/BlogSection";
 import Footer from "./components/Footer";
+import PlomberiePage from "./components/PlomberiePage";
 
 const HomePage = () => {
   return (
