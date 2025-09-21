@@ -205,7 +205,14 @@ const PlomberiePage = () => {
             {avantages.map((avantage, index) => (
               <div key={index} className="flex items-start space-x-4">
                 <div className={`w-16 h-16 ${cardColors[index]} rounded-2xl flex items-center justify-center shadow-lg flex-shrink-0`}>
-                  <span className="w-8 h-8 bg-black rounded-full opacity-70"></span>
+                  <img 
+                    src={index === 0 ? 'https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67cef0eb91d376e566030c94_feature-icon-01.svg' :
+                         index === 1 ? 'https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67cef0eb91d376e566030c95_feature-icon-02.svg' :
+                         index === 2 ? 'https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67cf2e55110c8ef373b77872_%E2%82%AC.png' :
+                         'https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67cf2f2bcd2d97dfe32f30e9_rouage.png'} 
+                    alt={avantage.title}
+                    className="w-8 h-8 filter brightness-0"
+                  />
                 </div>
                 <div className="flex-1">
                   <h3 className="text-lg font-bold text-blue-900 mb-2">
