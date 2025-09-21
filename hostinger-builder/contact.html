@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Plombier2.0 Toulouse</title>
+    <meta name="description" content="Contactez Plombier2.0 pour vos besoins en plomberie, chauffage et climatisation à Toulouse. Devis gratuit sous 24h. Intervention dans 30+ communes.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <div class="logo">
+                    <div class="logo-icon">🔥</div>
+                    <div class="logo-text">
+                        <span class="logo-main">Plombier</span><span class="logo-accent">2.0</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <nav class="nav-desktop">
+                <a href="index.html">Accueil</a>
+                <a href="plomberie.html">Plomberie</a>
+                <a href="chauffage.html">Chauffage</a>
+                <a href="climatisation.html">Climatisation</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+            
+            <!-- Desktop CTA -->
+            <div class="nav-cta">
+                <a href="#contact-form" class="btn btn-primary">Devis sous 24h</a>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div class="mobile-nav" id="mobileNav">
+            <a href="index.html">Accueil</a>
+            <a href="plomberie.html">Plomberie</a>
+            <a href="chauffage.html">Chauffage</a>
+            <a href="climatisation.html">Climatisation</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="#contact-form" class="btn btn-primary">Devis sous 24h</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-contact">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Contactez Plombier2.0</h1>
+                <p>Votre artisan plombier chauffagiste à Toulouse et alentours</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="contact-info">
+        <div class="container">
+            <div class="contact-cards">
+                <!-- Téléphone -->
+                <div class="contact-card">
+                    <div class="contact-icon phone-icon">📞</div>
+                    <h3>Téléphone</h3>
+                    <a href="tel:0780411053" class="phone-number">07 80 41 10 53</a>
+                    <p>Disponible 7j/7 pour les urgences</p>
+                </div>
+                
+                <!-- Horaires -->
+                <div class="contact-card">
+                    <div class="contact-icon clock-icon">🕒</div>
+                    <h3>Horaires</h3>
+                    <div class="schedule">
+                        <div class="schedule-item">
+                            <span>Lundi - Vendredi</span>
+                            <strong>8h00 - 19h00</strong>
+                        </div>
+                        <div class="schedule-item">
+                            <span>Samedi</span>
+                            <strong>9h00 - 17h00</strong>
+                        </div>
+                        <div class="schedule-item">
+                            <span>Dimanche</span>
+                            <strong>Urgences uniquement</strong>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Zone d'intervention -->
+                <div class="contact-card">
+                    <div class="contact-icon location-icon">📍</div>
+                    <h3>Zone d'intervention</h3>
+                    <p>Toulouse et plus de 30 communes environnantes</p>
+                    <button class="btn btn-secondary" onclick="toggleVilles()">Voir toutes les villes</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <section class="contact-main">
+        <div class="container">
+            <div class="contact-layout">
+                <!-- Formulaire de contact -->
+                <div class="contact-form-section">
+                    <h2>Demande de devis gratuit</h2>
+                    
+                    <form class="contact-form" id="contact-form" onsubmit="handleContactSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nom complet *</label>
+                                <input type="text" id="name" name="name" placeholder="Jean Dupont" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Téléphone *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="06 00 00 00 00" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" placeholder="jean.dupont@email.fr" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service">Type de service *</label>
+                                <select id="service" name="service" required>
+                                    <option value="">Choisir un service</option>
+                                    <option value="plomberie-urgence">Plomberie - Dépannage d'urgence</option>
+                                    <option value="plomberie-installation">Plomberie - Installation sanitaires</option>
+                                    <option value="plomberie-chauffe-eau">Plomberie - Réparation chauffe-eau</option>
+                                    <option value="chauffage-depannage">Chauffage - Dépannage chaudière</option>
+                                    <option value="chauffage-installation">Chauffage - Installation pompe à chaleur</option>
+                                    <option value="chauffage-entretien">Chauffage - Entretien annuel</option>
+                                    <option value="climatisation-installation">Climatisation - Installation clim réversible</option>
+                                    <option value="climatisation-depannage">Climatisation - Dépannage urgence</option>
+                                    <option value="climatisation-entretien">Climatisation - Entretien maintenance</option>
+                                    <option value="devis">Devis gratuit - Étude personnalisée</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="urgency">Urgence *</label>
+                                <select id="urgency" name="urgency" required>
+                                    <option value="">Niveau d'urgence</option>
+                                    <option value="immediate">Urgence immédiate (dans les 2h)</option>
+                                    <option value="urgent">Urgent (dans la journée)</option>
+                                    <option value="48h">Sous 48h</option>
+                                    <option value="semaine">Dans la semaine</option>
+                                    <option value="devis">Devis seulement</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="city">Votre ville *</label>
+                            <select id="city" name="city" required>
+                                <option value="">Sélectionner votre ville</option>
+                                <option value="toulouse">Toulouse</option>
+                                <option value="blagnac">Blagnac</option>
+                                <option value="colomiers">Colomiers</option>
+                                <option value="tournefeuille">Tournefeuille</option>
+                                <option value="muret">Muret</option>
+                                <option value="balma">Balma</option>
+                                <option value="lunion">L'Union</option>
+                                <option value="castelginest">Castelginest</option>
+                                <option value="fenouillet">Fenouillet</option>
+                                <option value="aucamville">Aucamville</option>
+                                <option value="cugnaux">Cugnaux</option>
+                                <option value="plaisance-du-touch">Plaisance-du-Touch</option>
+                                <option value="ramonville-saint-agne">Ramonville-Saint-Agne</option>
+                                <option value="castanet-tolosan">Castanet-Tolosan</option>
+                                <option value="portet-sur-garonne">Portet-sur-Garonne</option>
+                                <option value="villeneuve-tolosane">Villeneuve-Tolosane</option>
+                                <option value="pins-justaret">Pins-Justaret</option>
+                                <option value="pinsaguel">Pinsaguel</option>
+                                <option value="cornebarrieu">Cornebarrieu</option>
+                                <option value="seilh">Seilh</option>
+                                <option value="gagnac-sur-garonne">Gagnac-sur-Garonne</option>
+                                <option value="saint-jory">Saint-Jory</option>
+                                <option value="bruguieres">Bruguières</option>
+                                <option value="launaguet">Launaguet</option>
+                                <option value="fonbeauzard">Fonbeauzard</option>
+                                <option value="gratentour">Gratentour</option>
+                                <option value="saint-alban">Saint-Alban</option>
+                                <option value="montrabe">Montrabé</option>
+                                <option value="saint-jean">Saint-Jean</option>
+                                <option value="flourens">Flourens</option>
+                                <option value="pin-balma">Pin-Balma</option>
+                                <option value="quint-fonsegrives">Quint-Fonsegrives</option>
+                                <option value="dremil-lafage">Drémil-Lafage</option>
+                                <option value="montpitol">Montpitol</option>
+                                <option value="rouffiac-tolosan">Rouffiac-Tolosan</option>
+                                <option value="pechbonnieu">Pechbonnieu</option>
+                                <option value="lapeyrouse-fossat">Lapeyrouse-Fossat</option>
+                                <option value="saint-pierre">Saint-Pierre</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Description de votre demande</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Décrivez votre problème ou votre projet en détail..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large">Envoyer ma demande</button>
+                    </form>
+                </div>
+                
+                <!-- Zone d'intervention et réassurance -->
+                <div class="contact-side">
+                    <div class="intervention-zone">
+                        <h2>Nos zones d'intervention</h2>
+                        <div class="zone-card">
+                            <h3>Toulouse et sa région</h3>
+                            <p>Plombier2.0 intervient dans plus de 30 communes autour de Toulouse pour tous vos besoins en plomberie, chauffage et climatisation.</p>
+                            
+                            <div class="villes-list" id="villesList">
+                                <div class="ville-item">• Toulouse</div>
+                                <div class="ville-item">• Blagnac</div>
+                                <div class="ville-item">• Colomiers</div>
+                                <div class="ville-item">• Tournefeuille</div>
+                                <div class="ville-item">• Muret</div>
+                                <div class="ville-item">• Balma</div>
+                                <div class="ville-item">• L'Union</div>
+                                <div class="ville-item">• Castelginest</div>
+                                <div class="ville-item">• Fenouillet</div>
+                                <div class="ville-item">• Aucamville</div>
+                                <div class="ville-item">• Cugnaux</div>
+                                <div class="ville-item">• Plaisance-du-Touch</div>
+                                <div class="ville-item">• Ramonville-Saint-Agne</div>
+                                <div class="ville-item">• Castanet-Tolosan</div>
+                                <div class="ville-item">• Portet-sur-Garonne</div>
+                                <div class="ville-item">• Villeneuve-Tolosane</div>
+                                <div class="ville-item">• Pins-Justaret</div>
+                                <div class="ville-item">• Pinsaguel</div>
+                                <div class="ville-item">• Cornebarrieu</div>
+                                <div class="ville-item">• Seilh</div>
+                                <div class="ville-item">• Gagnac-sur-Garonne</div>
+                                <div class="ville-item">• Saint-Jory</div>
+                                <div class="ville-item">• Bruguières</div>
+                                <div class="ville-item">• Launaguet</div>
+                                <div class="ville-item">• Fonbeauzard</div>
+                                <div class="ville-item">• Gratentour</div>
+                                <div class="ville-item">• Saint-Alban</div>
+                                <div class="ville-item">• Montrabé</div>
+                                <div class="ville-item">• Saint-Jean</div>
+                                <div class="ville-item">• Flourens</div>
+                                <div class="ville-item">• Pin-Balma</div>
+                                <div class="ville-item">• Quint-Fonsegrives</div>
+                                <div class="ville-item">• Drémil-Lafage</div>
+                                <div class="ville-item">• Montpitol</div>
+                                <div class="ville-item">• Rouffiac-Tolosan</div>
+                                <div class="ville-item">• Pechbonnieu</div>
+                                <div class="ville-item">• Lapeyrouse-Fossat</div>
+                                <div class="ville-item">• Saint-Pierre</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Éléments de réassurance -->
+                    <div class="reassurance-section">
+                        <h3>Pourquoi nous choisir ?</h3>
+                        <div class="reassurance-items">
+                            <div class="reassurance-item">
+                                <div class="reassurance-icon">✓</div>
+                                <div class="reassurance-content">
+                                    <h4>Devis gratuit sous 24h</h4>
+                                    <p>Estimation précise et sans engagement</p>
+                                </div>
+                            </div>
+                            <div class="reassurance-item">
+                                <div class="reassurance-icon">✓</div>
+                                <div class="reassurance-content">
+                                    <h4>Intervention rapide</h4>
+                                    <p>Dépannage d'urgence 7j/7</p>
+                                </div>
+                            </div>
+                            <div class="reassurance-item">
+                                <div class="reassurance-icon">✓</div>
+                                <div class="reassurance-content">
+                                    <h4>Artisan certifié RGE</h4>
+                                    <p>Éligible aux aides de l'État</p>
+                                </div>
+                            </div>
+                            <div class="reassurance-item">
+                                <div class="reassurance-icon">✓</div>
+                                <div class="reassurance-content">
+                                    <h4>Garantie décennale</h4>
+                                    <p>Travaux garantis 10 ans</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">🔥</div>
+                        <div class="logo-text">
+                            <span class="logo-main">Plombier</span><span class="logo-accent">2.0</span>
+                        </div>
+                    </div>
+                    <p>Votre artisan plombier chauffagiste à Toulouse</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <a href="plomberie.html">Plomberie</a>
+                        <a href="chauffage.html">Chauffage</a>
+                        <a href="climatisation.html">Climatisation</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contact</h4>
+                        <a href="tel:0780411053">07 80 41 10 53</a>
+                        <a href="contact.html">Devis gratuit</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Plombier2.0. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <div class="floating-contact">
+        <a href="tel:0780411053" class="btn-floating" title="Appeler Plombier2.0">📞</a>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <span id="toastMessage"></span>
+            <button class="toast-close" onclick="hideToast()">&times;</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
