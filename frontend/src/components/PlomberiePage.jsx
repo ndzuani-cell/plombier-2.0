@@ -1,6 +1,7 @@
 import React from 'react';
 import { Button } from './ui/button';
 import { Card, CardContent } from './ui/card';
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from './ui/accordion';
 import { Check } from 'lucide-react';
 import Header from './Header';
 import Footer from './Footer';
