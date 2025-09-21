@@ -22,30 +22,32 @@ const ServicesSection = () => {
             const arrowColors = ['bg-orange-500', 'bg-gray-400', 'bg-yellow-500'];
             
             return (
-              <Card key={index} className="group border-0 shadow-lg rounded-2xl hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden h-[450px]">
-                <div className="h-[280px] overflow-hidden">
-                  <img 
-                    src={service.image} 
-                    alt={service.title}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                  />
-                </div>
-                <CardContent className="p-6 h-[170px] flex flex-col justify-between">
-                  <div>
-                    <h3 className={`text-xl font-bold mb-3 ${colors[index]}`}>
-                      {service.title}
-                    </h3>
-                    <p className="text-gray-600 leading-relaxed text-sm">
-                      {service.description}
-                    </p>
+              <a key={index} href={service.link} className="block">
+                <Card className="group border-0 shadow-lg rounded-2xl hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden h-[450px] cursor-pointer">
+                  <div className="h-[280px] overflow-hidden">
+                    <img 
+                      src={service.image} 
+                      alt={service.title}
+                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    />
                   </div>
-                  <div className="flex justify-end">
-                    <div className={`w-10 h-10 ${arrowColors[index]} rounded-full flex items-center justify-center`}>
-                      <ArrowRight className="w-5 h-5 text-white" />
+                  <CardContent className="p-6 h-[170px] flex flex-col justify-between">
+                    <div>
+                      <h3 className={`text-xl font-bold mb-3 ${colors[index]}`}>
+                        {service.title}
+                      </h3>
+                      <p className="text-gray-600 leading-relaxed text-sm">
+                        {service.description}
+                      </p>
                     </div>
-                  </div>
-                </CardContent>
-              </Card>
+                    <div className="flex justify-end">
+                      <div className={`w-10 h-10 ${arrowColors[index]} rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-200`}>
+                        <ArrowRight className="w-5 h-5 text-white" />
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              </a>
             );
           })}
         </div>
