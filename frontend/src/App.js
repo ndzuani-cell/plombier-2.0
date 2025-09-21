@@ -43,6 +43,7 @@ function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/plomberie" element={<PlomberiePage />} />
           <Route path="/chauffage" element={<ChauffagePage />} />
+          <Route path="/climatisation" element={<ClimatisationPage />} />
           <Route path="*" element={<HomePage />} />
         </Routes>
       </BrowserRouter>
