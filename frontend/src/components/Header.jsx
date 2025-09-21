@@ -27,25 +27,13 @@ const Header = () => {
           {/* Navigation Desktop */}
           <nav className="hidden md:flex items-center space-x-8">
             {mockData.navigation.map((item) => (
-              <div key={item.name} className="relative">
-                {item.hasDropdown ? (
-                  <button
-                    className="flex items-center space-x-1 text-gray-700 hover:text-blue-900 transition-colors duration-200"
-                    onMouseEnter={() => setIsDropdownOpen(true)}
-                    onMouseLeave={() => setIsDropdownOpen(false)}
-                  >
-                    <span className="font-medium">{item.name}</span>
-                    <ChevronDown className="w-4 h-4" />
-                  </button>
-                ) : (
-                  <a
-                    href={item.href}
-                    className="text-gray-700 hover:text-blue-900 font-medium transition-colors duration-200"
-                  >
-                    {item.name}
-                  </a>
-                )}
-              </div>
+              <a
+                key={item.name}
+                href={item.href}
+                className="text-gray-700 hover:text-blue-900 font-medium transition-colors duration-200"
+              >
+                {item.name}
+              </a>
             ))}
           </nav>
 
