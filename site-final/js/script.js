@@ -147,3 +147,52 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 });
+
+// Contact form handling
+function handleContactSubmit(event) {
+    event.preventDefault();
+    
+    const formData = new FormData(event.target);
+    const data = Object.fromEntries(formData);
+    
+    // Basic validation
+    if (!data.name || !data.email || !data.phone || !data.service || !data.urgency || !data.city) {
+        showToast('Veuillez remplir tous les champs obligatoires.', 'error');
+        return;
+    }
+    
+    // Email validation
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(data.email)) {
+        showToast('Veuillez entrer une adresse email valide.', 'error');
+        return;
+    }
+    
+    // Phone validation (basic French phone number)
+    const phoneRegex = /^(?:(?:\+33|0)[1-9](?:[0-9]{8}))$/;
+    const cleanPhone = data.phone.replace(/\s/g, '');
+    if (!phoneRegex.test(cleanPhone)) {
+        showToast('Veuillez entrer un numéro de téléphone valide.', 'error');
+        return;
+    }
+    
+    // Simulate form submission
+    setTimeout(() => {
+        showToast('Votre demande a été envoyée ! Nous vous recontacterons dans les plus brefs délais.', 'success');
+        event.target.reset();
+    }, 1000);
+}
+
+// Toggle cities list visibility
+function toggleVilles() {
+    const villesList = document.getElementById('villesList');
+    const button = event.target;
+    
+    if (villesList.style.display === 'none' || villesList.style.display === '') {
+        villesList.style.display = 'grid';
+        button.textContent = 'Masquer les villes';
+    } else {
+        villesList.style.display = 'none';
+        button.textContent = 'Voir toutes les villes';
+    }
+}
