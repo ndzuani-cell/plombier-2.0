@@ -15,6 +15,7 @@ import BlogSection from "./components/BlogSection";
 import Footer from "./components/Footer";
 import PlomberiePage from "./components/PlomberiePage";
 import ChauffagePage from "./components/ChauffagePage";
+import ClimatisationPage from "./components/ClimatisationPage";
 
 const HomePage = () => {
   return (
