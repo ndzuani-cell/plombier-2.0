@@ -2,10 +2,10 @@
 export const mockData = {
   // Navigation
   navigation: [
+    { name: 'Accueil', href: '/' },
     { name: 'Plomberie', href: '/plomberie' },
     { name: 'Chauffage', href: '/chauffage' },
-    { name: 'Climatisation', href: '/climatisation' },
-    { name: 'Toutes les pages', href: '/pages', hasDropdown: true }
+    { name: 'Climatisation', href: '/climatisation' }
   ],
 
   // Hero section
