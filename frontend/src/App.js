@@ -14,6 +14,7 @@ import TestimonialsSection from "./components/TestimonialsSection";
 import BlogSection from "./components/BlogSection";
 import Footer from "./components/Footer";
 import PlomberiePage from "./components/PlomberiePage";
+import ChauffagePage from "./components/ChauffagePage";
 
 const HomePage = () => {
   return (
