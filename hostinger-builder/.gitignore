@@ -1,0 +1,30 @@
+# Fichiers à ignorer pour Git/GitHub
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs et fichiers temporaires
+*.log
+*.tmp
+*.temp
+
+# Dossiers de cache
+.cache/
+node_modules/
+
+# Fichiers d'environnement local
+.env
+.env.local
+
+# Fichiers de sauvegarde des éditeurs
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Archives
+*.zip
+*.rar
+*.tar.gz

@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plombier2.0 - Plombier Chauffagiste à Toulouse</title>
+    <meta name="description" content="Plombier2.0, votre expert en plomberie et chauffage à Toulouse et alentours. Dépannage rapide, installation et entretien. Devis sous 24h.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <div class="logo-icon">🔥</div>
+                    <div class="logo-text">
+                        <span class="logo-main">Plombier</span>
+                        <span class="logo-accent">2.0</span>
+                    </div>
+                </div>
+
+                <!-- Navigation Desktop -->
+                <nav class="nav-desktop">
+                    <a href="index.html" class="nav-link active">Accueil</a>
+                    <a href="plomberie.html" class="nav-link">Plomberie</a>
+                    <a href="chauffage.html" class="nav-link">Chauffage</a>
+                    <a href="climatisation.html" class="nav-link">Climatisation</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <button class="btn btn-primary">Devis sous 24h</button>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <nav class="nav-mobile" id="mobileNav">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="plomberie.html" class="nav-link">Plomberie</a>
+                <a href="chauffage.html" class="nav-link">Chauffage</a>
+                <a href="climatisation.html" class="nav-link">Climatisation</a>
+                <button class="btn btn-primary mobile-cta">Devis sous 24h</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <!-- Content Left -->
+                <div class="hero-text">
+                    <h1>Votre Plombier Chauffagiste basé à Toulouse et alentours</h1>
+                    <p>Un artisan local pour l'installation, l'entretien et le dépannage d'urgence à des tarifs accessibles. Plombier et chauffagiste expert à Toulouse, Castelginest, Fenouillet, aucamville et sa région.</p>
+                    <button class="btn btn-accent btn-large">Devis sous 24h</button>
+                    <p class="hero-approval">Service approuvé par + de 100 foyers</p>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="hero-form-container">
+                    <div class="hero-form-bg"></div>
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Nom</label>
+                                <input type="text" id="name" name="name" placeholder="ex : Jean Dujardin" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="ex : jean@dujardin.fr" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Tél</label>
+                                <input type="tel" id="phone" name="phone" placeholder="ex : 06 00 00 00 00" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Mon besoin concerne</label>
+                                <select id="service" name="service" required>
+                                    <option value="">Choisir un service</option>
+                                    <option value="plomberie">Plomberie</option>
+                                    <option value="chauffage">Chauffage</option>
+                                    <option value="climatisation">Climatisation</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Être rappelé</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Pourquoi choisir un artisan de proximité à Toulouse ?</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon cyan">
+                        <img src="https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67cef0eb91d376e566030c94_feature-icon-01.svg" alt="Garantie décennale">
+                    </div>
+                    <div class="feature-content">
+                        <h3>Garantie décennale</h3>
+                        <p>Vos installations garanties 10 ans pour une sérénité totale.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon yellow">
+                        <img src="https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67cef0eb91d376e566030c95_feature-icon-02.svg" alt="Devis sous 24h">
+                    </div>
+                    <div class="feature-content">
+                        <h3>Devis sous 24h</h3>
+                        <p>Recevez votre devis personnalisé sous 24h !</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon red">
+                        <img src="https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67cf2e55110c8ef373b77872_%E2%82%AC.png" alt="Tarifs accessibles">
+                    </div>
+                    <div class="feature-content">
+                        <h3>Tarifs accessibles</h3>
+                        <p>Des prestations de qualité à des tarifs accessibles.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon orange">
+                        <img src="https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67cf2f2bcd2d97dfe32f30e9_rouage.png" alt="SAV sous 24h">
+                    </div>
+                    <div class="feature-content">
+                        <h3>SAV sous 24h</h3>
+                        <p>Intervention rapide en moins de 24h pour votre confort.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Plomberie, Chauffage & Climatisation</h2>
+                <p>Nos prestations sont certifiées RGE et couvertes par une garantie décennale pour une tranquillité d'esprit totale.</p>
+            </div>
+            <div class="services-grid">
+                <a href="plomberie.html" class="service-card">
+                    <div class="service-image">
+                        <img src="https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67d02b348d1c45c4ba1a9b05_plombier-climeo31-aucamville.png" alt="Plomberie">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title orange">Plomberie</h3>
+                        <p>Dépannage et maintenance rapide, efficace et installation sur mesure.</p>
+                        <div class="service-arrow orange">→</div>
+                    </div>
+                </a>
+                <a href="chauffage.html" class="service-card">
+                    <div class="service-image">
+                        <img src="https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67d02b342b2681be091b2351_chauffagiste-climeo31-aucamville.png" alt="Chauffage">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title blue">Chauffage</h3>
+                        <p>Chauffage performant, économique et confort garanti toute l'année.</p>
+                        <div class="service-arrow gray">→</div>
+                    </div>
+                </a>
+                <a href="climatisation.html" class="service-card">
+                    <div class="service-image">
+                        <img src="https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67d02b335e0f4e59fd6cfc97_climatisation-climeo31-aucamville.png" alt="Climatisation">
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title yellow">Climatisation</h3>
+                        <p>Climatisation réversible dès 1150€, confort optimal été comme hiver.</p>
+                        <div class="service-arrow yellow">→</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Satisfaction Google</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">+15 ans</div>
+                    <div class="stat-label">D'expérience professionnelle</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">1 150€</div>
+                    <div class="stat-label">Prix d'entrée pour votre clim</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process">
+        <div class="container">
+            <div class="section-header">
+                <p class="process-subtitle">Besoin d'aide ? Notre équipe est disponible 7j/7 pour vous accompagner !</p>
+            </div>
+            <div class="process-content" id="processContent">
+                <div class="process-visual">
+                    <img id="processImage" src="https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67cef0eb91d376e566030ca9_step-image-01.avif" alt="Étape 1">
+                </div>
+                <div class="process-info">
+                    <div class="process-step">
+                        <div class="step-number pink" id="stepNumber">01</div>
+                        <h3 id="stepTitle">Devis rapide</h3>
+                    </div>
+                    <p id="stepDescription">Contactez-nous par téléphone ou via notre formulaire : devis gratuit sous 24h.</p>
+                </div>
+            </div>
+            <div class="process-controls">
+                <button class="process-btn" id="prevStep">‹</button>
+                <div class="process-indicators">
+                    <span class="indicator active" data-step="0"></span>
+                    <span class="indicator" data-step="1"></span>
+                    <span class="indicator" data-step="2"></span>
+                </div>
+                <button class="process-btn" id="nextStep">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Démarrez dès aujourd'hui !</h2>
+                <p>Vous rêvez de moderniser votre chauffage ou de profiter d'un confort optimal grâce à la climatisation ? Ne remettez plus vos projets à plus tard :</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-white">Tous nos services</button>
+                    <button class="btn btn-accent">Chiffrer mon projet</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon">🔥</div>
+                        <div class="logo-text">
+                            <span class="logo-main">Plombier</span>
+                            <span class="logo-accent">2.0</span>
+                        </div>
+                    </div>
+                    <p>Votre expert en plomberie et chauffage à Toulouse et alentours. Dépannage rapide, installation et entretien.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Nos Services</h3>
+                    <ul>
+                        <li><a href="plomberie.html">Plomberie</a></li>
+                        <li><a href="chauffage.html">Chauffage</a></li>
+                        <li><a href="climatisation.html">Climatisation</a></li>
+                        <li><a href="#depannage">Dépannage d'urgence</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Zones d'intervention</h3>
+                    <ul>
+                        <li><a href="#toulouse">Toulouse</a></li>
+                        <li><a href="#castelginest">Castelginest</a></li>
+                        <li><a href="#fenouillet">Fenouillet</a></li>
+                        <li><a href="#aucamville">Aucamville</a></li>
+                        <li><a href="#launaguet">Launaguet</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="icon">📞</span>
+                            <span>07 80 41 10 53</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">✉️</span>
+                            <span>contact@plombier2point0.fr</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📍</span>
+                            <span>2 rue de Metz<br>31000 Toulouse</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Plombier2.0. Tous droits réservés. | RGE Qualibat | Garantie décennale</p>
+                <div class="footer-links">
+                    <a href="#mentions">Mentions légales</a>
+                    <a href="#confidentialite">Politique de confidentialité</a>
+                    <a href="#cgv">CGV</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <div class="floating-contact">
+        <button class="btn-floating" title="Nous contacter">
+            📞
+        </button>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <span class="toast-icon">✅</span>
+            <div class="toast-text">
+                <div class="toast-title">Demande envoyée !</div>
+                <div class="toast-message">Nous vous recontacterons dans les 24h.</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
