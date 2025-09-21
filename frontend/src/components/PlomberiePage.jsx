@@ -388,6 +388,61 @@ const PlomberiePage = () => {
         </div>
       </section>
 
+      {/* Section Autres Services */}
+      <section className="py-16 bg-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-4xl lg:text-5xl font-bold text-blue-900 mb-12">
+            Autres Services
+          </h2>
+
+          <div className="grid md:grid-cols-2 gap-8 max-w-4xl">
+            {/* Service Chauffage */}
+            <div className="group cursor-pointer">
+              <div className="relative overflow-hidden rounded-2xl mb-6">
+                <img 
+                  src="https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67d02b342b2681be091b2351_chauffagiste-climeo31-aucamville.png"
+                  alt="Chauffage"
+                  className="w-full h-[300px] object-cover group-hover:scale-110 transition-transform duration-500"
+                />
+                <div className="absolute top-4 right-4 w-12 h-12 bg-gray-400 rounded-full flex items-center justify-center">
+                  <svg className="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M7.33 24l-2.83-2.829 9.339-9.175-9.339-9.167 2.83-2.829 12.17 11.996z"/>
+                  </svg>
+                </div>
+              </div>
+              <h3 className="text-2xl font-bold text-blue-900 mb-3">
+                Chauffage
+              </h3>
+              <p className="text-gray-600 text-lg">
+                Chauffage performant, économique et confort garanti toute l'année.
+              </p>
+            </div>
+
+            {/* Service Climatisation */}
+            <div className="group cursor-pointer">
+              <div className="relative overflow-hidden rounded-2xl mb-6">
+                <img 
+                  src="https://cdn.prod.website-files.com/67cef0ea91d376e566030b5b/67d02b335e0f4e59fd6cfc97_climatisation-climeo31-aucamville.png"
+                  alt="Climatisation"
+                  className="w-full h-[300px] object-cover group-hover:scale-110 transition-transform duration-500"
+                />
+                <div className="absolute top-4 right-4 w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center">
+                  <svg className="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M7.33 24l-2.83-2.829 9.339-9.175-9.339-9.167 2.83-2.829 12.17 11.996z"/>
+                  </svg>
+                </div>
+              </div>
+              <h3 className="text-2xl font-bold text-orange-500 mb-3">
+                Climatisation
+              </h3>
+              <p className="text-gray-600 text-lg">
+                Climatisation réversible dès 1150€, confort optimal été comme hiver.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <Footer />
     </div>
   );
