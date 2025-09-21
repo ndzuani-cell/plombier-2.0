@@ -6,6 +6,7 @@ import HomePage from "./components/HomePage";
 import PlomberiePage from "./components/PlomberiePage";
 import ChauffagePage from "./components/ChauffagePage";
 import ClimatisationPage from "./components/ClimatisationPage";
+import ContactPage from "./components/ContactPage";
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
           <Route path="/plomberie" element={<PlomberiePage />} />
           <Route path="/chauffage" element={<ChauffagePage />} />
           <Route path="/climatisation" element={<ClimatisationPage />} />
+          <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<HomePage />} />
         </Routes>
       </BrowserRouter>
